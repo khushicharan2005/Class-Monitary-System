@@ -1,0 +1,10 @@
+flask
+requests
+opencv-python
+numpy
+pandas
+scikit-learn
+torch
+torchvision
+ultralytics
+mysql-connector-python
